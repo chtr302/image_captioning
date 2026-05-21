@@ -1,0 +1,31 @@
+[project]
+name = "image-captioning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136.1",
+    "gradio>=6.14.0",
+    "matplotlib>=3.10.8",
+    "nltk>=3.9.2",
+    "numpy>=2.4.1",
+    "open-clip-torch>=3.3.0",
+    "opencv-python>=4.13.0.92",
+    "pandas>=3.0.0",
+    "pillow>=12.1.0",
+    "python-multipart>=0.0.28",
+    "torch>=2.10.0",
+    "torchvision>=0.25.0",
+    "tqdm>=4.67.1",
+    "uvicorn>=0.46.0",
+]
+
+[dependency-groups]
+dev = [
+    "onnxruntime>=1.24.4",
+    "onnxscript>=0.7.0",
+    "pycocoevalcap>=1.2",
+    "requests>=2.33.1",
+    "tokenizers>=0.22.2",
+]
