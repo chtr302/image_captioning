@@ -26,3 +26,11 @@ class Config:
     
     # --- Device ---
     device = torch.device("mps" if torch.backends.mps.is_available() else "cuda" if torch.cuda.is_available() else "cpu")
+
+    # --- Paths (Kaggle defaults; override for local runs) ---
+    feat_dir            = "/kaggle/working/features"
+    coco_caption_path   = "/kaggle/input/coco-captions/coco_captions.csv"
+    flickr_caption_path = "/kaggle/input/flickr30k/dataset.json"
+    tokenizer_path      = "captioner/v13_tokenizer.json"
+    best_model_path     = "captioner/best_model_v13.pth"
+
